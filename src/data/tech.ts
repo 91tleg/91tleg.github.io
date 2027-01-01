@@ -1,26 +1,17 @@
 import {
-  siAstro,
   siC,
   siCmake,
   siCplusplus,
   siEspressif,
-  siPostgresql,
   siPython,
-  siReact,
   siRust,
-  siSqlite,
   siStmicroelectronics,
-  siSvelte,
-  siTypescript,
 } from 'simple-icons';
 import freertos from '../assets/freertos.png';
 import zephyr from '../assets/zephyr.svg';
-import aws from '../assets/aws.svg';
 import gtest from '../assets/gtest.png';
 import unity from '../assets/unity.png';
 
-// Logos in src/assets (zephyr.svg, aws.svg) are from Wikimedia Commons. Zephyr is the project's
-// kite mark with the wordmark removed. All names and logos are trademarks of their owners.
 export interface Tech {
   name: string;
   color: string;
@@ -54,7 +45,6 @@ export const techGroups: TechGroup[] = [
       { name: 'C++', svgPath: siCplusplus.path, color: '#7a1fa2' },
       { name: 'Rust', svgPath: siRust.path, color: '#a5430f' },
       { name: 'Python', svgPath: siPython.path, color: '#1b6b2f' },
-      { name: 'TypeScript', svgPath: siTypescript.path, color: '#2b63a8' },
     ],
   },
   {
@@ -63,22 +53,6 @@ export const techGroups: TechGroup[] = [
       { name: 'CMake', svgPath: siCmake.path, color: '#1f6f3f' },
       { name: 'GTest', icon: gtest, color: '#b36a00' },
       { name: 'Unity', icon: unity, color: '#444' },
-    ],
-  },
-  {
-    title: 'Backend & cloud',
-    items: [
-      { name: 'AWS', icon: aws, color: '#b36a00', cutOff: '0% 50%' },
-      { name: 'PostgreSQL', svgPath: siPostgresql.path, color: '#2f4f9e' },
-      { name: 'SQLite', svgPath: siSqlite.path, color: '#0b4b6b' },
-    ],
-  },
-  {
-    title: 'Web',
-    items: [
-      { name: 'Astro', svgPath: siAstro.path, color: '#8a2fb5' },
-      { name: 'Svelte', svgPath: siSvelte.path, color: '#c4310a' },
-      { name: 'React', svgPath: siReact.path, color: '#1f6f86' },
     ],
   },
 ];
